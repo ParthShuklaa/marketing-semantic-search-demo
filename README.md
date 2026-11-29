@@ -1,5 +1,9 @@
 # M04 classroom kit
 Business problem: find relevant marketing knowledge even when wording differs. Synthetic dataset, 15 records. Python 3.11 recommended.
+
+## Learner lab
+
+Work through the [guided lab](LEARNER_LAB.md) and complete the TODOs in [learner_starter.py](learner_starter.py) with one prompt at a time. The lab uses the same 15 marketing records and runs locally on CPU.
 ## Windows CMD (also VS Code CMD terminal)
 Extract ZIP, open its folder in VS Code or CMD, then:
 ```cmd
