@@ -2,6 +2,8 @@
 
 Complete five small functions in [learner_starter.py](learner_starter.py). By the end, you'll be able to explain how a query becomes a vector, what a vector database stores, and why vector search can find a record that keyword search misses.
 
+Use the [marketing search FAQ](FAQ.md) to review the concepts and test your understanding.
+
 ## Get started
 
 Use Python 3.11 and open a terminal in the repo folder. Install the following into your active Python environment or reuse the environment from the demo.
